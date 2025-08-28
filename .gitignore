@@ -2,6 +2,9 @@
 __pycache__/
 *.py[codz]
 *$py.class
+/logs
+# Ignorando o arquivo de tópicos
+topicos_disponiveis.txt
 
 # C extensions
 *.so
